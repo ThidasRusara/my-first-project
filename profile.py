@@ -10,7 +10,7 @@ print("                   ")
 
 name = "Thidas Rusara"
 age  = 15
-school = "K/Bombuwala Sri Dhrmaloka Maha Vidyalaya"
+school = "K/Bombuwala Sri Dharmaloka Maha Vidyalaya"
 grade = 11
 favourite = "Robotics, Programming, content creation"
 
