@@ -1,18 +1,18 @@
 # 📂 My first github assignment
 ## I am Thidas Rusara.
 
-I am beginner for programing, web devolpment and  Arduino projects. I learn python programming, Ai development, web development and Arduino projects.I made this project for FixeyEDU python course assignment.
+I am beginner for programming, web  development and  Arduino projects. I learn python programming, Ai development, web development and Arduino projects.I made this project for FixeyEDU python course assignment.
 
 ## Inside this Project
 This project inside has,
 
-my Name 
+🔸my Name 
 
-my age
+🔸my age
 
-my grade 
+🔸my grade 
 
-and other details about myself.
+🔸and other details about myself.
 
 
 
