@@ -8,14 +8,11 @@ This project inside has,
 
 my Name 
 
-
 my age
-
 
 my grade 
 
-
-and other details about myself
+and other details about myself.
 
 
 
