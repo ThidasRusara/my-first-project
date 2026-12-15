@@ -14,7 +14,7 @@ This project inside has,
 
 🔸and other details about myself.
 
-# What used lanuage.
+### What used language.
 🔸 Python
 
 
