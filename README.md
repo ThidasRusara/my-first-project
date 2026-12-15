@@ -14,6 +14,9 @@ This project inside has,
 
 🔸and other details about myself.
 
+# What used lanuage.
+🔸 Python
+
 
 ##  Thank you
 
